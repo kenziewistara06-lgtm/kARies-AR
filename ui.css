@@ -1,0 +1,39 @@
+/* Existing styles tetap, hanya tambah di bawah ini */
+
+#surfaceButtons {
+  position: absolute;
+  bottom: 150px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+}
+
+.surface-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.85);
+  border: 1px solid #aaa;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.surface-btn:hover {
+  background: rgba(255,255,255,1);
+}
+
+#surfaceInfo {
+  position: absolute;
+  bottom: 210px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 15px;
+  background: rgba(0,0,0,0.78);
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  max-width: 260px;
+  text-align: center;
+}
+
+.hidden { display: none; }

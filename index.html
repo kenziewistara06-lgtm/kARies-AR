@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>kARies - AR Edukasi Gigi</title>
+  <link rel="stylesheet" href="./ui.css">
+</head>
+<body>
+  <!-- XR Button (center top) -->
+  <button id="xrBtn" class="xr-btn">Enter AR</button>
+
+  <!-- AR canvas -->
+  <canvas id="canvas"></canvas>
+
+  <!-- UI overlay -->
+  <div id="ui">
+    <div id="bars">
+      <div class="status-bar clean">
+        <img src="icons/water.png" class="status-icon" alt="Kebersihan">
+        <span class="status-label">Kebersihan</span>
+        <div class="bar-fill"><div id="cleanFill" class="bar-inner" style="width:100%"></div></div>
+      </div>
+
+      <div class="status-bar health">
+        <img src="icons/heart.png" class="status-icon" alt="Kesehatan">
+        <span class="status-label">Kesehatan</span>
+        <div class="bar-fill"><div id="healthFill" class="bar-inner" style="width:100%"></div></div>
+      </div>
+    </div>
+
+    <div id="infoText">
+      Tekan Enter AR. Lalu arahkan kamera ke lantai hingga muncul lingkaran hijau dan tekan lingkaran untuk memunculkan gigi!
+    </div>
+
+    <div id="buttons">
+      <button class="action-btn brush" data-action="brush">
+        <img src="icons/sikat.png" alt="Gosok Gigi">
+        <span>Gosok Gigi</span>
+      </button>
+
+      <button class="action-btn healthy" data-action="healthy">
+        <img src="icons/wortel.png" alt="Makanan Sehat">
+        <span>Makanan Sehat</span>
+      </button>
+
+      <button class="action-btn sweet" data-action="sweet">
+        <img src="icons/permen.png" alt="Makanan Manis">
+        <span>Makanan Manis</span>
+      </button>
+    </div>
+
+    <!-- NEW: Scale Buttons -->
+    <div id="scaleButtons">
+      <button id="scaleUpBtn" class="scale-btn">Perbesar</button>
+      <button id="scaleDownBtn" class="scale-btn">Perkecil</button>
+    </div>
+
+    <!-- NEW: extra buttons -->
+    <div id="extraButtons">
+      <button id="resetBtn" class="extra-btn">Reset</button>
+      <button id="exitBtn" class="extra-btn">Exit AR</button>
+    </div>
+
+    <!-- 🔹 NEW: ODBLM Buttons -->
+    <div id="surfaceButtons">
+      <button class="surface-btn" data-surface="O">O</button>
+      <button class="surface-btn" data-surface="D">D</button>
+      <button class="surface-btn" data-surface="B">B</button>
+      <button class="surface-btn" data-surface="L">L</button>
+      <button class="surface-btn" data-surface="M">M</button>
+    </div>
+
+    <!-- 🔹 NEW: Info Popup -->
+    <div id="surfaceInfo" class="hidden"></div>
+
+  </div>
+
+  <!-- UI logic first -->
+  <script src="./ui.js"></script>
+
+  <!-- AR logic (module) -->
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
